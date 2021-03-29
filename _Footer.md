@@ -1,1 +1,1 @@
-copywrite alok pandey
+Copyright (c) 2021 Alok Pandey  
